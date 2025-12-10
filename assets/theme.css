@@ -1,0 +1,66 @@
+/**
+ * HyprZap Theme
+ * Clean transparent theme for Hyprland
+ */
+
+/* Remove doodle background */
+[data-testid="chat-background"]>div:first-child {
+    background-image: none !important;
+    background-color: transparent !important;
+}
+
+/* Main app - transparent */
+html,
+body,
+#app {
+    background-color: rgba(0, 0, 0, 0.7) !important;
+}
+
+/* Left sidebar */
+#side,
+[data-testid="chat-list"] {
+    background-color: rgba(0, 0, 0, 0.8) !important;
+}
+
+/* Headers */
+header {
+    background-color: rgba(0, 0, 0, 0.85) !important;
+}
+
+/* Chat area */
+[data-testid="conversation-panel-wrapper"] {
+    background-color: rgba(0, 0, 0, 0.6) !important;
+}
+
+/* Footer / input area */
+footer {
+    background-color: rgba(0, 0, 0, 0.85) !important;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Menus */
+[role="menu"],
+[role="listbox"],
+[role="dialog"] {
+    background-color: rgba(30, 30, 30, 0.95) !important;
+}
+
+/* QR code - keep visible */
+[data-testid="qrcode"] {
+    background-color: white !important;
+    padding: 16px !important;
+    border-radius: 12px !important;
+}

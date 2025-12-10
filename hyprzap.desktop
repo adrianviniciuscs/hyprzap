@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=HyprZap
+Comment=WhatsApp Web Client
+Exec=/path/to/hyprzap/hyprzap.sh
+Icon=/path/to/hyprzap/assets/icon.png
+Terminal=false
+Type=Application
+Categories=Network;Chat;InstantMessaging;
+StartupWMClass=hyprzap
